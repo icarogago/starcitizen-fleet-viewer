@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "roberts_space_industries_aurora_es",
+    "nome": "Aurora ES",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_aurora_es.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-aurora/Aurora-ES"
+  },
+  {
+    "id": "roberts_space_industries_aurora_lx",
+    "nome": "Aurora LX",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_aurora_lx.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-aurora/Aurora-LX"
+  },
+  {
+    "id": "roberts_space_industries_aurora_mr",
+    "nome": "Aurora MR",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_aurora_mr.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-aurora/Aurora-MR"
+  },
+  {
+    "id": "roberts_space_industries_aurora_cl",
+    "nome": "Aurora CL",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_aurora_cl.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-aurora/Aurora-CL"
+  },
+  {
+    "id": "roberts_space_industries_aurora_ln",
+    "nome": "Aurora LN",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_aurora_ln.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-aurora/Aurora-LN"
+  },
+  {
+    "id": "origin_jumpworks_300i",
+    "nome": "300i",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_300i.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/origin-300/300i"
+  },
+  {
+    "id": "origin_jumpworks_315p",
+    "nome": "315p",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_315p.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/origin-300/315p"
+  },
+  {
+    "id": "origin_jumpworks_325a",
+    "nome": "325a",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_325a.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/origin-300/325a"
+  },
+  {
+    "id": "origin_jumpworks_350r",
+    "nome": "350r",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_350r.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/origin-300/350r"
+  },
+  {
+    "id": "anvil_aerospace_f7c_hornet_mk_i",
+    "nome": "F7C Hornet Mk I",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f7c_hornet_mk_i.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-hornet/F7C-Hornet-Mk-I"
+  },
+  {
+    "id": "anvil_aerospace_f7c_hornet_wildfire_mk_i",
+    "nome": "F7C Hornet Wildfire Mk I",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f7c_hornet_wildfire_mk_i.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-hornet/F7C-Hornet-Wildfire-Mk-I"
+  },
+  {
+    "id": "anvil_aerospace_f7a_hornet_mk_i",
+    "nome": "F7A Hornet Mk I",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f7a_hornet_mk_i.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-hornet/F7A-Hornet-Mk-I"
+  },
+  {
+    "id": "anvil_aerospace_f7c_s_hornet_ghost_mk_i",
+    "nome": "F7C-S Hornet Ghost Mk I",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f7c_s_hornet_ghost_mk_i.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-hornet/F7C-S-Hornet-Ghost-Mk-I"
+  },
+  {
+    "id": "anvil_aerospace_f7c_r_hornet_tracker_mk_i",
+    "nome": "F7C-R Hornet Tracker Mk I",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f7c_r_hornet_tracker_mk_i.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-hornet/F7C-R-Hornet-Tracker-Mk-I"
+  },
+  {
+    "id": "anvil_aerospace_f7c_m_super_hornet_mk_i",
+    "nome": "F7C-M Super Hornet Mk I",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f7c_m_super_hornet_mk_i.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-hornet/F7C-M-Super-Hornet-Mk-I"
+  },
+  {
+    "id": "anvil_aerospace_f7c_m_super_hornet_heartseeker_mk_i",
+    "nome": "F7C-M Super Hornet Heartseeker Mk I",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f7c_m_super_hornet_heartseeker_mk_i.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-hornet/F7C-M-Super-Hornet-Heartseeker-Mk-I"
+  },
+  {
+    "id": "roberts_space_industries_constellation_aquila",
+    "nome": "Constellation Aquila",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_constellation_aquila.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-constellation/Constellation-Aquila"
+  },
+  {
+    "id": "roberts_space_industries_constellation_andromeda",
+    "nome": "Constellation Andromeda",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_constellation_andromeda.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-constellation/Constellation-Andromeda"
+  },
+  {
+    "id": "roberts_space_industries_constellation_taurus",
+    "nome": "Constellation Taurus",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_constellation_taurus.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-constellation/Constellation-Taurus"
+  },
+  {
+    "id": "roberts_space_industries_constellation_phoenix",
+    "nome": "Constellation Phoenix",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_constellation_phoenix.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-constellation/Constellation-Phoenix"
+  },
+  {
+    "id": "roberts_space_industries_constellation_phoenix_emerald",
+    "nome": "Constellation Phoenix Emerald",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_constellation_phoenix_emerald.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-constellation/Constellation-Phoenix-Emerald"
+  },
+  {
+    "id": "misc_freelancer",
+    "nome": "Freelancer",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_freelancer.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/misc-freelancer/Freelancer"
+  },
+  {
+    "id": "misc_freelancer_dur",
+    "nome": "Freelancer DUR",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_freelancer_dur.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/misc-freelancer/Freelancer-DUR"
+  },
+  {
+    "id": "misc_freelancer_max",
+    "nome": "Freelancer MAX",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_freelancer_max.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/misc-freelancer/Freelancer-MAX"
+  },
+  {
+    "id": "misc_freelancer_mis",
+    "nome": "Freelancer MIS",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_freelancer_mis.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/misc-freelancer/Freelancer-MIS"
+  },
+  {
+    "id": "drake_interplanetary_cutlass_black",
+    "nome": "Cutlass Black",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_cutlass_black.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-cutlass/Cutlass-Black"
+  },
+  {
+    "id": "drake_interplanetary_cutlass_red",
+    "nome": "Cutlass Red",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_cutlass_red.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-cutlass/Cutlass-Red"
+  },
+  {
+    "id": "drake_interplanetary_cutlass_blue",
+    "nome": "Cutlass Blue",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_cutlass_blue.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-cutlass/Cutlass-Blue"
+  },
+  {
+    "id": "drake_interplanetary_cutlass_black_best_in_show_edition_2949",
+    "nome": "Cutlass Black Best In Show Edition 2949",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_cutlass_black_best_in_show_edition_2949.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-cutlass/Cutlass-Black-Best-In-Show-Edition-2949"
+  },
+  {
+    "id": "drake_interplanetary_cutlass_steel",
+    "nome": "Cutlass Steel",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_cutlass_steel.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-cutlass/Cutlass-Steel"
+  },
+  {
+    "id": "aegis_dynamics_avenger_stalker",
+    "nome": "Avenger Stalker",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_avenger_stalker.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/aegis-avenger/Avenger-Stalker"
+  },
+  {
+    "id": "aegis_dynamics_avenger_titan_renegade",
+    "nome": "Avenger Titan Renegade",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_avenger_titan_renegade.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/aegis-avenger/Avenger-Titan-Renegade"
+  },
+  {
+    "id": "aegis_dynamics_avenger_warlock",
+    "nome": "Avenger Warlock",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_avenger_warlock.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/aegis-avenger/Avenger-Warlock"
+  },
+  {
+    "id": "aegis_dynamics_avenger_titan",
+    "nome": "Avenger Titan",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_avenger_titan.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/aegis-avenger/Avenger-Titan"
+  },
+  {
+    "id": "anvil_aerospace_gladiator",
+    "nome": "Gladiator",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_gladiator.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-gladiator/Gladiator"
+  },
+  {
+    "id": "origin_jumpworks_m50",
+    "nome": "M50",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_m50.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/origin-m50/M50"
+  },
+  {
+    "id": "misc_starfarer",
+    "nome": "Starfarer",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_starfarer.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/misc-starfarer/Starfarer"
+  },
+  {
+    "id": "misc_starfarer_gemini",
+    "nome": "Starfarer Gemini",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_starfarer_gemini.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/misc-starfarer/Starfarer-Gemini"
+  },
+  {
+    "id": "drake_interplanetary_caterpillar",
+    "nome": "Caterpillar",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_caterpillar.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-caterpillar/Caterpillar"
+  },
+  {
+    "id": "drake_interplanetary_caterpillar_pirate_edition",
+    "nome": "Caterpillar Pirate Edition",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_caterpillar_pirate_edition.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-caterpillar/Caterpillar-Pirate-Edition"
+  },
+  {
+    "id": "drake_interplanetary_caterpillar_best_in_show_edition_2949",
+    "nome": "Caterpillar Best In Show Edition 2949",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_caterpillar_best_in_show_edition_2949.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-caterpillar/Caterpillar-Best-In-Show-Edition-2949"
+  },
+  {
+    "id": "aegis_dynamics_retaliator",
+    "nome": "Retaliator",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_retaliator.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/aegis-retaliator/Retaliator"
+  },
+  {
+    "id": "vanduul_scythe",
+    "nome": "Scythe",
+    "fabricante": "Vanduul",
+    "thumb": "assets/ships/vanduul_scythe.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/scythe/Scythe"
+  },
+  {
+    "id": "aegis_dynamics_idris_m",
+    "nome": "Idris-M",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_idris_m.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/aegis-idris/Idris-M"
+  },
+  {
+    "id": "aegis_dynamics_idris_p",
+    "nome": "Idris-P",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_idris_p.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/aegis-idris/Idris-P"
+  },
+  {
+    "id": "kruger_intergalactic_p_52_merlin",
+    "nome": "P-52 Merlin",
+    "fabricante": "Kruger Intergalactic",
+    "thumb": "assets/ships/kruger_intergalactic_p_52_merlin.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/p52-merlin/P-52-Merlin"
+  },
+  {
+    "id": "consolidated_outland_mustang_alpha",
+    "nome": "Mustang Alpha",
+    "fabricante": "Consolidated Outland",
+    "thumb": "assets/ships/consolidated_outland_mustang_alpha.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/mustang/Mustang-Alpha"
+  },
+  {
+    "id": "consolidated_outland_mustang_beta",
+    "nome": "Mustang Beta",
+    "fabricante": "Consolidated Outland",
+    "thumb": "assets/ships/consolidated_outland_mustang_beta.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/mustang/Mustang-Beta"
+  },
+  {
+    "id": "consolidated_outland_mustang_gamma",
+    "nome": "Mustang Gamma",
+    "fabricante": "Consolidated Outland",
+    "thumb": "assets/ships/consolidated_outland_mustang_gamma.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/mustang/Mustang-Gamma"
+  },
+  {
+    "id": "consolidated_outland_mustang_delta",
+    "nome": "Mustang Delta",
+    "fabricante": "Consolidated Outland",
+    "thumb": "assets/ships/consolidated_outland_mustang_delta.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/mustang/Mustang-Delta"
+  },
+  {
+    "id": "consolidated_outland_mustang_omega",
+    "nome": "Mustang Omega",
+    "fabricante": "Consolidated Outland",
+    "thumb": "assets/ships/consolidated_outland_mustang_omega.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/mustang/Mustang-Omega"
+  },
+  {
+    "id": "consolidated_outland_mustang_alpha_vindicator",
+    "nome": "Mustang Alpha Vindicator",
+    "fabricante": "Consolidated Outland",
+    "thumb": "assets/ships/consolidated_outland_mustang_alpha_vindicator.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/mustang/Mustang-Alpha-Vindicator"
+  },
+  {
+    "id": "aegis_dynamics_redeemer",
+    "nome": "Redeemer",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_redeemer.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/redeemer/Redeemer"
+  },
+  {
+    "id": "aegis_dynamics_gladius",
+    "nome": "Gladius",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_gladius.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/gladius/Gladius"
+  },
+  {
+    "id": "aegis_dynamics_gladius_valiant",
+    "nome": "Gladius Valiant",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_gladius_valiant.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/gladius/Gladius-Valiant"
+  },
+  {
+    "id": "aegis_dynamics_gladius_pirate_edition",
+    "nome": "Gladius Pirate Edition",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_gladius_pirate_edition.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/gladius/Gladius-Pirate-Edition"
+  },
+  {
+    "id": "aopoa_khartu_al",
+    "nome": "Khartu-Al",
+    "fabricante": "Aopoa",
+    "thumb": "assets/ships/aopoa_khartu_al.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/khartu/Khartu-Al"
+  },
+  {
+    "id": "banu_merchantman",
+    "nome": "Merchantman",
+    "fabricante": "Banu",
+    "thumb": "assets/ships/banu_merchantman.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/merchantman/Merchantman"
+  },
+  {
+    "id": "origin_jumpworks_890_jump",
+    "nome": "890 Jump",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_890_jump.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/890-jump/890-Jump"
+  },
+  {
+    "id": "anvil_aerospace_carrack",
+    "nome": "Carrack",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_carrack.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/carrack/Carrack"
+  },
+  {
+    "id": "anvil_aerospace_carrack_w_c8x",
+    "nome": "Carrack w/C8X",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_carrack_w_c8x.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/carrack/Carrack-W-C8X"
+  },
+  {
+    "id": "anvil_aerospace_carrack_expedition_w_c8x",
+    "nome": "Carrack Expedition w/C8X",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_carrack_expedition_w_c8x.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/carrack/Carrack-Expedition-W-C8X"
+  },
+  {
+    "id": "anvil_aerospace_carrack_expedition",
+    "nome": "Carrack Expedition",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_carrack_expedition.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/carrack/Carrack-Expedition"
+  },
+  {
+    "id": "drake_interplanetary_herald",
+    "nome": "Herald",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_herald.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/herald/Herald"
+  },
+  {
+    "id": "misc_hull_c",
+    "nome": "Hull C",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_hull_c.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/hull/Hull-C"
+  },
+  {
+    "id": "misc_hull_a",
+    "nome": "Hull A",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_hull_a.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/hull/Hull-A"
+  },
+  {
+    "id": "misc_hull_b",
+    "nome": "Hull B",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_hull_b.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/hull/Hull-B"
+  },
+  {
+    "id": "misc_hull_d",
+    "nome": "Hull D",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_hull_d.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/hull/Hull-D"
+  },
+  {
+    "id": "misc_hull_e",
+    "nome": "Hull E",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_hull_e.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/hull/Hull-E"
+  },
+  {
+    "id": "roberts_space_industries_orion",
+    "nome": "Orion",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_orion.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/orion/Orion"
+  },
+  {
+    "id": "aegis_dynamics_reclaimer",
+    "nome": "Reclaimer",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_reclaimer.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/reclaimer/Reclaimer"
+  },
+  {
+    "id": "aegis_dynamics_reclaimer_best_in_show_edition_2949",
+    "nome": "Reclaimer Best In Show Edition 2949",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_reclaimer_best_in_show_edition_2949.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/reclaimer/Reclaimer-Best-In-Show-Edition-2949"
+  },
+  {
+    "id": "aegis_dynamics_javelin",
+    "nome": "Javelin",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_javelin.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/aegis-javelin/Javelin"
+  },
+  {
+    "id": "aegis_dynamics_vanguard_warden",
+    "nome": "Vanguard Warden",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_vanguard_warden.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/vanguard/Vanguard-Warden"
+  },
+  {
+    "id": "aegis_dynamics_vanguard_harbinger",
+    "nome": "Vanguard Harbinger",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_vanguard_harbinger.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/vanguard/Vanguard-Harbinger"
+  },
+  {
+    "id": "aegis_dynamics_vanguard_sentinel",
+    "nome": "Vanguard Sentinel",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_vanguard_sentinel.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/vanguard/Vanguard-Sentinel"
+  },
+  {
+    "id": "aegis_dynamics_vanguard_hoplite",
+    "nome": "Vanguard Hoplite",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_vanguard_hoplite.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/vanguard/Vanguard-Hoplite"
+  },
+  {
+    "id": "misc_reliant_kore",
+    "nome": "Reliant Kore",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_reliant_kore.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/reliant/Reliant-Kore"
+  },
+  {
+    "id": "misc_reliant_mako",
+    "nome": "Reliant Mako",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_reliant_mako.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/reliant/Reliant-Mako"
+  },
+  {
+    "id": "misc_reliant_sen",
+    "nome": "Reliant Sen",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_reliant_sen.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/reliant/Reliant-Sen"
+  },
+  {
+    "id": "misc_reliant_tana",
+    "nome": "Reliant Tana",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_reliant_tana.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/reliant/Reliant-Tana"
+  },
+  {
+    "id": "crusader_industries_genesis",
+    "nome": "Genesis",
+    "fabricante": "Crusader Industries",
+    "thumb": "assets/ships/crusader_industries_genesis.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/starliner/Genesis"
+  },
+  {
+    "id": "esperia_glaive",
+    "nome": "Glaive",
+    "fabricante": "Esperia",
+    "thumb": "assets/ships/esperia_glaive.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/esperia-glaive/Glaive"
+  },
+  {
+    "id": "misc_endeavor",
+    "nome": "Endeavor",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_endeavor.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/misc-endeavor/Endeavor"
+  },
+  {
+    "id": "aegis_dynamics_sabre",
+    "nome": "Sabre",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_sabre.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/sabre/Sabre"
+  },
+  {
+    "id": "aegis_dynamics_sabre_comet",
+    "nome": "Sabre Comet",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_sabre_comet.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/sabre/Sabre-Comet"
+  },
+  {
+    "id": "aegis_dynamics_sabre_raven",
+    "nome": "Sabre Raven",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_sabre_raven.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/sabre/Sabre-Raven"
+  },
+  {
+    "id": "aegis_dynamics_sabre_firebird",
+    "nome": "Sabre Firebird",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_sabre_firebird.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/sabre/Sabre-Firebird"
+  },
+  {
+    "id": "aegis_dynamics_sabre_peregrine",
+    "nome": "Sabre Peregrine",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_sabre_peregrine.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/sabre/Sabre-Peregrine"
+  },
+  {
+    "id": "anvil_aerospace_crucible",
+    "nome": "Crucible",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_crucible.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/crucible/Crucible"
+  },
+  {
+    "id": "kruger_intergalactic_p_72_archimedes",
+    "nome": "P-72 Archimedes",
+    "fabricante": "Kruger Intergalactic",
+    "thumb": "assets/ships/kruger_intergalactic_p_72_archimedes.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/p72-archimedes/P-72-Archimedes"
+  },
+  {
+    "id": "kruger_intergalactic_p_72_archimedes_emerald",
+    "nome": "P-72 Archimedes Emerald",
+    "fabricante": "Kruger Intergalactic",
+    "thumb": "assets/ships/kruger_intergalactic_p_72_archimedes_emerald.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/p72-archimedes/P-72-Archimedes-Emerald"
+  },
+  {
+    "id": "esperia_blade",
+    "nome": "Blade",
+    "fabricante": "Esperia",
+    "thumb": "assets/ships/esperia_blade.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/vanduul-blade/Blade"
+  },
+  {
+    "id": "misc_prospector",
+    "nome": "Prospector",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_prospector.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/misc-prospector/Prospector"
+  },
+  {
+    "id": "drake_interplanetary_buccaneer",
+    "nome": "Buccaneer",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_buccaneer.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-buccaneer/Buccaneer"
+  },
+  {
+    "id": "drake_interplanetary_dragonfly_yellowjacket",
+    "nome": "Dragonfly Yellowjacket",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_dragonfly_yellowjacket.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-dragonfly/Dragonfly-Yellowjacket"
+  },
+  {
+    "id": "drake_interplanetary_dragonfly_black",
+    "nome": "Dragonfly Black",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_dragonfly_black.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-dragonfly/Dragonfly-Black"
+  },
+  {
+    "id": "argo_astronautics_mpuv_personnel",
+    "nome": "MPUV Personnel",
+    "fabricante": "Argo Astronautics",
+    "thumb": "assets/ships/argo_astronautics_mpuv_personnel.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/argo/MPUV-Personnel"
+  },
+  {
+    "id": "argo_astronautics_mpuv_cargo",
+    "nome": "MPUV Cargo",
+    "fabricante": "Argo Astronautics",
+    "thumb": "assets/ships/argo_astronautics_mpuv_cargo.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/argo/MPUV-Cargo"
+  },
+  {
+    "id": "argo_astronautics_mpuv_tractor",
+    "nome": "MPUV Tractor",
+    "fabricante": "Argo Astronautics",
+    "thumb": "assets/ships/argo_astronautics_mpuv_tractor.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/argo/MPUV-Tractor"
+  },
+  {
+    "id": "anvil_aerospace_terrapin",
+    "nome": "Terrapin",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_terrapin.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/terrapin/Terrapin"
+  },
+  {
+    "id": "anvil_aerospace_terrapin_medic",
+    "nome": "Terrapin Medic",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_terrapin_medic.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/terrapin/Terrapin-Medic"
+  },
+  {
+    "id": "roberts_space_industries_polaris",
+    "nome": "Polaris",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_polaris.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/polaris/Polaris"
+  },
+  {
+    "id": "esperia_prowler",
+    "nome": "Prowler",
+    "fabricante": "Esperia",
+    "thumb": "assets/ships/esperia_prowler.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/prowler/Prowler"
+  },
+  {
+    "id": "esperia_prowler_utility",
+    "nome": "Prowler Utility",
+    "fabricante": "Esperia",
+    "thumb": "assets/ships/esperia_prowler_utility.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/prowler/Prowler-Utility"
+  },
+  {
+    "id": "origin_jumpworks_85x",
+    "nome": "85X",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_85x.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/85x/85X"
+  },
+  {
+    "id": "mirai_razor",
+    "nome": "Razor",
+    "fabricante": "Mirai",
+    "thumb": "assets/ships/mirai_razor.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/razor/Razor"
+  },
+  {
+    "id": "mirai_razor_ex",
+    "nome": "Razor EX",
+    "fabricante": "Mirai",
+    "thumb": "assets/ships/mirai_razor_ex.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/razor/Razor-EX"
+  },
+  {
+    "id": "mirai_razor_lx",
+    "nome": "Razor LX",
+    "fabricante": "Mirai",
+    "thumb": "assets/ships/mirai_razor_lx.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/razor/Razor-LX"
+  },
+  {
+    "id": "anvil_aerospace_hurricane",
+    "nome": "Hurricane",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_hurricane.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/hurricane/Hurricane"
+  },
+  {
+    "id": "banu_defender",
+    "nome": "Defender",
+    "fabricante": "Banu",
+    "thumb": "assets/ships/banu_defender.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/defender/Defender"
+  },
+  {
+    "id": "aegis_dynamics_eclipse",
+    "nome": "Eclipse",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_eclipse.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/eclipse/Eclipse"
+  },
+  {
+    "id": "aopoa_nox",
+    "nome": "Nox",
+    "fabricante": "Aopoa",
+    "thumb": "assets/ships/aopoa_nox.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/nox/Nox"
+  },
+  {
+    "id": "aopoa_nox_kue",
+    "nome": "Nox Kue",
+    "fabricante": "Aopoa",
+    "thumb": "assets/ships/aopoa_nox_kue.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/nox/Nox-Kue"
+  },
+  {
+    "id": "tumbril_cyclone",
+    "nome": "Cyclone",
+    "fabricante": "Tumbril",
+    "thumb": "assets/ships/tumbril_cyclone.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/cyclone/Cyclone"
+  },
+  {
+    "id": "tumbril_cyclone_tr",
+    "nome": "Cyclone TR",
+    "fabricante": "Tumbril",
+    "thumb": "assets/ships/tumbril_cyclone_tr.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/cyclone/Cyclone-TR"
+  },
+  {
+    "id": "tumbril_cyclone_rc",
+    "nome": "Cyclone RC",
+    "fabricante": "Tumbril",
+    "thumb": "assets/ships/tumbril_cyclone_rc.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/cyclone/Cyclone-RC"
+  },
+  {
+    "id": "tumbril_cyclone_rn",
+    "nome": "Cyclone RN",
+    "fabricante": "Tumbril",
+    "thumb": "assets/ships/tumbril_cyclone_rn.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/cyclone/Cyclone-RN"
+  },
+  {
+    "id": "tumbril_cyclone_aa",
+    "nome": "Cyclone AA",
+    "fabricante": "Tumbril",
+    "thumb": "assets/ships/tumbril_cyclone_aa.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/cyclone/Cyclone-AA"
+  },
+  {
+    "id": "tumbril_cyclone_mt",
+    "nome": "Cyclone MT",
+    "fabricante": "Tumbril",
+    "thumb": "assets/ships/tumbril_cyclone_mt.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/cyclone/Cyclone-MT"
+  },
+  {
+    "id": "roberts_space_industries_ursa",
+    "nome": "Ursa",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_ursa.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/ursa/Ursa"
+  },
+  {
+    "id": "roberts_space_industries_ursa_fortuna",
+    "nome": "Ursa Fortuna",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_ursa_fortuna.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/ursa/Ursa-Fortuna"
+  },
+  {
+    "id": "roberts_space_industries_lynx",
+    "nome": "Lynx ",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_lynx.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/ursa/Lynx"
+  },
+  {
+    "id": "roberts_space_industries_ursa_medivac",
+    "nome": "Ursa Medivac",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_ursa_medivac.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/ursa/Ursa-Medivac"
+  },
+  {
+    "id": "origin_jumpworks_600i_touring",
+    "nome": "600i Touring",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_600i_touring.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/600i/600i-Touring"
+  },
+  {
+    "id": "origin_jumpworks_600i_explorer",
+    "nome": "600i Explorer",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_600i_explorer.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/600i/600i-Explorer"
+  },
+  {
+    "id": "origin_jumpworks_x1",
+    "nome": "X1",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_x1.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/x1/X1"
+  },
+  {
+    "id": "origin_jumpworks_x1_velocity",
+    "nome": "X1 Velocity",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_x1_velocity.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/x1/X1-Velocity"
+  },
+  {
+    "id": "origin_jumpworks_x1_force",
+    "nome": "X1 Force",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_x1_force.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/x1/X1-Force"
+  },
+  {
+    "id": "consolidated_outland_pioneer",
+    "nome": "Pioneer",
+    "fabricante": "Consolidated Outland",
+    "thumb": "assets/ships/consolidated_outland_pioneer.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/pioneer/Pioneer"
+  },
+  {
+    "id": "anvil_aerospace_hawk",
+    "nome": "Hawk",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_hawk.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/hawk/Hawk"
+  },
+  {
+    "id": "aegis_dynamics_hammerhead",
+    "nome": "Hammerhead",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_hammerhead.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/hammerhead/Hammerhead"
+  },
+  {
+    "id": "aegis_dynamics_hammerhead_best_in_show_edition_2949",
+    "nome": "Hammerhead Best In Show Edition 2949",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_hammerhead_best_in_show_edition_2949.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/hammerhead/Hammerhead-Best-In-Show-Edition-2949"
+  },
+  {
+    "id": "tumbril_nova",
+    "nome": "Nova",
+    "fabricante": "Tumbril",
+    "thumb": "assets/ships/tumbril_nova.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/nova-tank/Nova"
+  },
+  {
+    "id": "aegis_dynamics_vulcan",
+    "nome": "Vulcan",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_vulcan.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/vulcan/Vulcan"
+  },
+  {
+    "id": "origin_jumpworks_100i",
+    "nome": "100i",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_100i.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/origin-100/100i"
+  },
+  {
+    "id": "origin_jumpworks_125a",
+    "nome": "125a",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_125a.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/origin-100/125a"
+  },
+  {
+    "id": "origin_jumpworks_135c",
+    "nome": "135c",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_135c.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/origin-100/135c"
+  },
+  {
+    "id": "crusader_industries_c2_hercules",
+    "nome": "C2 Hercules",
+    "fabricante": "Crusader Industries",
+    "thumb": "assets/ships/crusader_industries_c2_hercules.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/crusader-starlifter/C2-Hercules"
+  },
+  {
+    "id": "crusader_industries_m2_hercules",
+    "nome": "M2 Hercules",
+    "fabricante": "Crusader Industries",
+    "thumb": "assets/ships/crusader_industries_m2_hercules.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/crusader-starlifter/M2-Hercules"
+  },
+  {
+    "id": "crusader_industries_a2_hercules",
+    "nome": "A2 Hercules",
+    "fabricante": "Crusader Industries",
+    "thumb": "assets/ships/crusader_industries_a2_hercules.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/crusader-starlifter/A2-Hercules"
+  },
+  {
+    "id": "drake_interplanetary_vulture",
+    "nome": "Vulture",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_vulture.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-vulture/Vulture"
+  },
+  {
+    "id": "roberts_space_industries_apollo_triage",
+    "nome": "Apollo Triage",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_apollo_triage.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-apollo/Apollo-Triage"
+  },
+  {
+    "id": "roberts_space_industries_apollo_medivac",
+    "nome": "Apollo Medivac",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_apollo_medivac.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-apollo/Apollo-Medivac"
+  },
+  {
+    "id": "crusader_industries_mercury",
+    "nome": "Mercury",
+    "fabricante": "Crusader Industries",
+    "thumb": "assets/ships/crusader_industries_mercury.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/crusader-mercury-star-runner/Mercury"
+  },
+  {
+    "id": "anvil_aerospace_valkyrie",
+    "nome": "Valkyrie",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_valkyrie.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-valkyrie/Valkyrie"
+  },
+  {
+    "id": "anvil_aerospace_valkyrie_liberator_edition",
+    "nome": "Valkyrie Liberator Edition",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_valkyrie_liberator_edition.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-valkyrie/Valkyrie-Liberator-Edition"
+  },
+  {
+    "id": "drake_interplanetary_kraken",
+    "nome": "Kraken",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_kraken.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-kraken/Kraken"
+  },
+  {
+    "id": "drake_interplanetary_kraken_privateer",
+    "nome": "Kraken Privateer",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_kraken_privateer.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-kraken/Kraken-Privateer"
+  },
+  {
+    "id": "anvil_aerospace_arrow",
+    "nome": "Arrow",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_arrow.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-arrow/Arrow"
+  },
+  {
+    "id": "aopoa_san_tok_yai",
+    "nome": "San'tok.yāi",
+    "fabricante": "Aopoa",
+    "thumb": "assets/ships/aopoa_san_tok_yai.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/aopoa-santokyai/Santoky-i"
+  },
+  {
+    "id": "argo_astronautics_srv",
+    "nome": "SRV",
+    "fabricante": "Argo Astronautics",
+    "thumb": "assets/ships/argo_astronautics_srv.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/argo-srv/SRV"
+  },
+  {
+    "id": "drake_interplanetary_corsair",
+    "nome": "Corsair",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_corsair.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/drake-corsair/Corsair"
+  },
+  {
+    "id": "tumbril_ranger_rc",
+    "nome": "Ranger RC",
+    "fabricante": "Tumbril",
+    "thumb": "assets/ships/tumbril_ranger_rc.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/tumbril-ranger/Ranger-RC"
+  },
+  {
+    "id": "tumbril_ranger_tr",
+    "nome": "Ranger TR",
+    "fabricante": "Tumbril",
+    "thumb": "assets/ships/tumbril_ranger_tr.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/tumbril-ranger/Ranger-TR"
+  },
+  {
+    "id": "tumbril_ranger_cv",
+    "nome": "Ranger CV",
+    "fabricante": "Tumbril",
+    "thumb": "assets/ships/tumbril_ranger_cv.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/tumbril-ranger/Ranger-CV"
+  },
+  {
+    "id": "anvil_aerospace_ballista",
+    "nome": "Ballista ",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_ballista.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-ballista/Ballista"
+  },
+  {
+    "id": "anvil_aerospace_anvil_ballista_snowblind",
+    "nome": "Anvil Ballista Snowblind",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_anvil_ballista_snowblind.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-ballista/Anvil-Ballista-Snowblind"
+  },
+  {
+    "id": "anvil_aerospace_anvil_ballista_dunestalker",
+    "nome": "Anvil Ballista Dunestalker",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_anvil_ballista_dunestalker.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-ballista/Anvil-Ballista-Dunestalker"
+  },
+  {
+    "id": "aegis_dynamics_nautilus",
+    "nome": "Nautilus ",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_nautilus.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/aegis-nautilus/Nautilus"
+  },
+  {
+    "id": "aegis_dynamics_nautilus_solstice_edition",
+    "nome": "Nautilus Solstice Edition",
+    "fabricante": "Aegis Dynamics",
+    "thumb": "assets/ships/aegis_dynamics_nautilus_solstice_edition.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/aegis-nautilus/Nautilus-Solstice-Edition"
+  },
+  {
+    "id": "roberts_space_industries_mantis",
+    "nome": "Mantis",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_mantis.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-mantis/Mantis"
+  },
+  {
+    "id": "anvil_aerospace_c8_pisces",
+    "nome": "C8 Pisces",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_c8_pisces.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-pisces/C8-Pisces"
+  },
+  {
+    "id": "anvil_aerospace_c8x_pisces_expedition",
+    "nome": "C8X Pisces Expedition ",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_c8x_pisces_expedition.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-pisces/C8X-Pisces-Expedition"
+  },
+  {
+    "id": "anvil_aerospace_c8r_pisces",
+    "nome": "C8R Pisces",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_c8r_pisces.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-pisces/C8R-Pisces"
+  },
+  {
+    "id": "crusader_industries_ares_inferno",
+    "nome": "Ares Inferno ",
+    "fabricante": "Crusader Industries",
+    "thumb": "assets/ships/crusader_industries_ares_inferno.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/crusader-ares/Ares-Inferno"
+  },
+  {
+    "id": "crusader_industries_ares_ion",
+    "nome": "Ares Ion",
+    "fabricante": "Crusader Industries",
+    "thumb": "assets/ships/crusader_industries_ares_ion.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/crusader-ares/Ares-Ion"
+  },
+  {
+    "id": "argo_astronautics_mole",
+    "nome": "MOLE",
+    "fabricante": "Argo Astronautics",
+    "thumb": "assets/ships/argo_astronautics_mole.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/argo-mole/MOLE"
+  },
+  {
+    "id": "argo_astronautics_argo_mole_carbon_edition",
+    "nome": "Argo Mole Carbon Edition",
+    "fabricante": "Argo Astronautics",
+    "thumb": "assets/ships/argo_astronautics_argo_mole_carbon_edition.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/argo-mole/Argo-Mole-Carbon-Edition"
+  },
+  {
+    "id": "argo_astronautics_argo_mole_talus_edition",
+    "nome": "Argo Mole Talus Edition",
+    "fabricante": "Argo Astronautics",
+    "thumb": "assets/ships/argo_astronautics_argo_mole_talus_edition.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/argo-mole/Argo-Mole-Talus-Edition"
+  },
+  {
+    "id": "origin_jumpworks_g12",
+    "nome": "G12",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_g12.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/origin-g12/G12"
+  },
+  {
+    "id": "origin_jumpworks_g12r",
+    "nome": "G12r",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_g12r.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/origin-g12/G12r"
+  },
+  {
+    "id": "origin_jumpworks_g12a",
+    "nome": "G12a",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_g12a.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/origin-g12/G12a"
+  },
+  {
+    "id": "esperia_talon",
+    "nome": "Talon",
+    "fabricante": "Esperia",
+    "thumb": "assets/ships/esperia_talon.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/talon/Talon"
+  },
+  {
+    "id": "esperia_talon_shrike",
+    "nome": "Talon Shrike",
+    "fabricante": "Esperia",
+    "thumb": "assets/ships/esperia_talon_shrike.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/talon/Talon-Shrike"
+  },
+  {
+    "id": "greycat_industrial_roc_ds",
+    "nome": "ROC-DS",
+    "fabricante": "Greycat Industrial",
+    "thumb": "assets/ships/greycat_industrial_roc_ds.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/roc/ROC-DS"
+  },
+  {
+    "id": "greycat_industrial_roc",
+    "nome": "ROC",
+    "fabricante": "Greycat Industrial",
+    "thumb": "assets/ships/greycat_industrial_roc.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/roc/ROC"
+  },
+  {
+    "id": "greycat_industrial_ptv",
+    "nome": "PTV",
+    "fabricante": "Greycat Industrial",
+    "thumb": "assets/ships/greycat_industrial_ptv.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/ptv/PTV"
+  },
+  {
+    "id": "consolidated_outland_nomad",
+    "nome": "Nomad",
+    "fabricante": "Consolidated Outland",
+    "thumb": "assets/ships/consolidated_outland_nomad.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/nomad/Nomad"
+  },
+  {
+    "id": "roberts_space_industries_perseus",
+    "nome": "Perseus",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_perseus.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/perseus/Perseus"
+  },
+  {
+    "id": "roberts_space_industries_scorpius",
+    "nome": "Scorpius",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_scorpius.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/scorpius/Scorpius"
+  },
+  {
+    "id": "roberts_space_industries_scorpius_antares",
+    "nome": "Scorpius Antares",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_scorpius_antares.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/scorpius/Scorpius-Antares"
+  },
+  {
+    "id": "gatac_manufacture_railen",
+    "nome": "Railen",
+    "fabricante": "Gatac Manufacture",
+    "thumb": "assets/ships/gatac_manufacture_railen.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/railen/Railen"
+  },
+  {
+    "id": "origin_jumpworks_400i",
+    "nome": "400i",
+    "fabricante": "Origin Jumpworks",
+    "thumb": "assets/ships/origin_jumpworks_400i.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/400i/400i"
+  },
+  {
+    "id": "anvil_aerospace_liberator",
+    "nome": "Liberator",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_liberator.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/liberator/Liberator"
+  },
+  {
+    "id": "misc_odyssey",
+    "nome": "Odyssey",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_odyssey.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/odyssey/Odyssey"
+  },
+  {
+    "id": "argo_astronautics_raft",
+    "nome": "RAFT",
+    "fabricante": "Argo Astronautics",
+    "thumb": "assets/ships/argo_astronautics_raft.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/raft/RAFT"
+  },
+  {
+    "id": "anvil_aerospace_spartan",
+    "nome": "Spartan",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_spartan.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/spartan/Spartan"
+  },
+  {
+    "id": "consolidated_outland_hoverquad",
+    "nome": "HoverQuad",
+    "fabricante": "Consolidated Outland",
+    "thumb": "assets/ships/consolidated_outland_hoverquad.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/hoverquad/HoverQuad"
+  },
+  {
+    "id": "misc_expanse",
+    "nome": "Expanse",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_expanse.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/expanse/Expanse"
+  },
+  {
+    "id": "anvil_aerospace_legionnaire",
+    "nome": "Legionnaire",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_legionnaire.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/legionnaire/Legionnaire"
+  },
+  {
+    "id": "drake_interplanetary_mule",
+    "nome": "Mule",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_mule.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/mule/Mule"
+  },
+  {
+    "id": "anvil_aerospace_centurion",
+    "nome": "Centurion",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_centurion.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/centurion/Centurion"
+  },
+  {
+    "id": "crusader_industries_c1_spirit",
+    "nome": "C1 Spirit",
+    "fabricante": "Crusader Industries",
+    "thumb": "assets/ships/crusader_industries_c1_spirit.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/spirit/C1-Spirit"
+  },
+  {
+    "id": "crusader_industries_a1_spirit",
+    "nome": "A1 Spirit ",
+    "fabricante": "Crusader Industries",
+    "thumb": "assets/ships/crusader_industries_a1_spirit.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/spirit/A1-Spirit"
+  },
+  {
+    "id": "crusader_industries_e1_spirit",
+    "nome": "E1 Spirit",
+    "fabricante": "Crusader Industries",
+    "thumb": "assets/ships/crusader_industries_e1_spirit.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/spirit/E1-Spirit"
+  },
+  {
+    "id": "greycat_industrial_stv",
+    "nome": "STV",
+    "fabricante": "Greycat Industrial",
+    "thumb": "assets/ships/greycat_industrial_stv.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/stv/STV"
+  },
+  {
+    "id": "drake_interplanetary_cutter",
+    "nome": "Cutter",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_cutter.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/cutter/Cutter"
+  },
+  {
+    "id": "drake_interplanetary_cutter_scout",
+    "nome": "Cutter Scout",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_cutter_scout.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/cutter/Cutter-Scout"
+  },
+  {
+    "id": "drake_interplanetary_cutter_rambler",
+    "nome": "Cutter Rambler",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_cutter_rambler.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/cutter/Cutter-Rambler"
+  },
+  {
+    "id": "roberts_space_industries_galaxy",
+    "nome": "Galaxy",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_galaxy.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/galaxy/Galaxy"
+  },
+  {
+    "id": "mirai_fury",
+    "nome": "Fury",
+    "fabricante": "Mirai",
+    "thumb": "assets/ships/mirai_fury.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/fury/Fury"
+  },
+  {
+    "id": "mirai_fury_mx",
+    "nome": "Fury MX",
+    "fabricante": "Mirai",
+    "thumb": "assets/ships/mirai_fury_mx.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/fury/Fury-MX"
+  },
+  {
+    "id": "mirai_fury_lx",
+    "nome": "Fury LX",
+    "fabricante": "Mirai",
+    "thumb": "assets/ships/mirai_fury_lx.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/fury/Fury-LX"
+  },
+  {
+    "id": "tumbril_storm",
+    "nome": "Storm",
+    "fabricante": "Tumbril",
+    "thumb": "assets/ships/tumbril_storm.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/storm/Storm"
+  },
+  {
+    "id": "tumbril_storm_aa",
+    "nome": "Storm AA",
+    "fabricante": "Tumbril",
+    "thumb": "assets/ships/tumbril_storm_aa.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/storm/Storm-AA"
+  },
+  {
+    "id": "roberts_space_industries_zeus_mk_ii_es",
+    "nome": "Zeus Mk II ES",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_zeus_mk_ii_es.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/zeus-mk-ii/Zeus-Mk-II-ES"
+  },
+  {
+    "id": "roberts_space_industries_zeus_mk_ii_mr",
+    "nome": "Zeus Mk II MR",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_zeus_mk_ii_mr.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/zeus-mk-ii/Zeus-Mk-II-MR"
+  },
+  {
+    "id": "roberts_space_industries_zeus_mk_ii_cl",
+    "nome": "Zeus Mk II CL",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_zeus_mk_ii_cl.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/zeus-mk-ii/Zeus-Mk-II-CL"
+  },
+  {
+    "id": "roberts_space_industries_arrastra",
+    "nome": "Arrastra",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_arrastra.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/arrastra/Arrastra"
+  },
+  {
+    "id": "anvil_aerospace_f8c_lightning",
+    "nome": "F8C Lightning",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f8c_lightning.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/lightning/F8C-Lightning"
+  },
+  {
+    "id": "anvil_aerospace_f8c_lightning_executive_edition",
+    "nome": "F8C Lightning Executive Edition",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f8c_lightning_executive_edition.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/lightning/F8C-Lightning-Executive-Edition"
+  },
+  {
+    "id": "gatac_manufacture_syulen",
+    "nome": "Syulen",
+    "fabricante": "Gatac Manufacture",
+    "thumb": "assets/ships/gatac_manufacture_syulen.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/syulen/Syulen"
+  },
+  {
+    "id": "anvil_aerospace_f7a_hornet_mk_ii",
+    "nome": "F7A Hornet Mk II",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f7a_hornet_mk_ii.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-hornet-mkii/F7A-Hornet-Mk-II"
+  },
+  {
+    "id": "anvil_aerospace_f7c_hornet_mk_ii",
+    "nome": "F7C Hornet Mk II",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f7c_hornet_mk_ii.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-hornet-mkii/F7C-Hornet-Mk-II"
+  },
+  {
+    "id": "anvil_aerospace_f7c_r_hornet_tracker_mk_ii",
+    "nome": "F7C-R Hornet Tracker Mk II",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f7c_r_hornet_tracker_mk_ii.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-hornet-mkii/F7C-R-Hornet-Tracker-Mk-II"
+  },
+  {
+    "id": "anvil_aerospace_f7c_s_hornet_ghost_mk_ii",
+    "nome": "F7C-S Hornet Ghost Mk II",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f7c_s_hornet_ghost_mk_ii.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-hornet-mkii/F7C-S-Hornet-Ghost-Mk-II"
+  },
+  {
+    "id": "anvil_aerospace_f7c_m_super_hornet_mk_ii",
+    "nome": "F7C-M Super Hornet Mk II ",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_f7c_m_super_hornet_mk_ii.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-hornet-mkii/F7C-M-Super-Hornet-Mk-II"
+  },
+  {
+    "id": "mirai_pulse",
+    "nome": "Pulse",
+    "fabricante": "Mirai",
+    "thumb": "assets/ships/mirai_pulse.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/mirai-pulse/Pulse"
+  },
+  {
+    "id": "mirai_pulse_lx",
+    "nome": "Pulse LX",
+    "fabricante": "Mirai",
+    "thumb": "assets/ships/mirai_pulse_lx.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/mirai-pulse/Pulse-LX"
+  },
+  {
+    "id": "drake_interplanetary_ironclad",
+    "nome": "Ironclad",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_ironclad.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/ironclad/Ironclad"
+  },
+  {
+    "id": "drake_interplanetary_ironclad_assault",
+    "nome": "Ironclad Assault",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_ironclad_assault.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/ironclad/Ironclad-Assault"
+  },
+  {
+    "id": "argo_astronautics_atls",
+    "nome": "ATLS",
+    "fabricante": "Argo Astronautics",
+    "thumb": "assets/ships/argo_astronautics_atls.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/atls/ATLS"
+  },
+  {
+    "id": "argo_astronautics_atls_geo",
+    "nome": "ATLS GEO",
+    "fabricante": "Argo Astronautics",
+    "thumb": "assets/ships/argo_astronautics_atls_geo.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/atls/ATLS-GEO"
+  },
+  {
+    "id": "misc_starlancer_max",
+    "nome": "Starlancer MAX",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_starlancer_max.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/starlancer/Starlancer-MAX"
+  },
+  {
+    "id": "misc_starlancer_tac",
+    "nome": "Starlancer TAC",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_starlancer_tac.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/starlancer/Starlancer-TAC"
+  },
+  {
+    "id": "crusader_industries_intrepid",
+    "nome": "Intrepid",
+    "fabricante": "Crusader Industries",
+    "thumb": "assets/ships/crusader_industries_intrepid.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/intrepid/Intrepid"
+  },
+  {
+    "id": "argo_astronautics_csv_sm",
+    "nome": "CSV-SM",
+    "fabricante": "Argo Astronautics",
+    "thumb": "assets/ships/argo_astronautics_csv_sm.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/csv/CSV-SM"
+  },
+  {
+    "id": "anvil_aerospace_paladin",
+    "nome": "Paladin",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_paladin.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/paladin/Paladin"
+  },
+  {
+    "id": "mirai_guardian",
+    "nome": "Guardian",
+    "fabricante": "Mirai",
+    "thumb": "assets/ships/mirai_guardian.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/guardian/Guardian"
+  },
+  {
+    "id": "mirai_guardian_qi",
+    "nome": "Guardian QI",
+    "fabricante": "Mirai",
+    "thumb": "assets/ships/mirai_guardian_qi.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/guardian/Guardian-QI"
+  },
+  {
+    "id": "mirai_guardian_mx",
+    "nome": "Guardian MX",
+    "fabricante": "Mirai",
+    "thumb": "assets/ships/mirai_guardian_mx.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/guardian/Guardian-MX"
+  },
+  {
+    "id": "misc_fortune",
+    "nome": "Fortune",
+    "fabricante": "MISC",
+    "thumb": "assets/ships/misc_fortune.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/fortune/Fortune"
+  },
+  {
+    "id": "drake_interplanetary_golem",
+    "nome": "Golem",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_golem.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/golem/Golem"
+  },
+  {
+    "id": "drake_interplanetary_golem_ox",
+    "nome": "Golem OX",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_golem_ox.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/golem/Golem-OX"
+  },
+  {
+    "id": "greycat_industrial_mtc",
+    "nome": "MTC",
+    "fabricante": "Greycat Industrial",
+    "thumb": "assets/ships/greycat_industrial_mtc.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/mtc/MTC"
+  },
+  {
+    "id": "anvil_aerospace_asgard",
+    "nome": "Asgard",
+    "fabricante": "Anvil Aerospace",
+    "thumb": "assets/ships/anvil_aerospace_asgard.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/anvil-asgard/Asgard"
+  },
+  {
+    "id": "roberts_space_industries_meteor",
+    "nome": "Meteor",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_meteor.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/rsi-meteor/Meteor"
+  },
+  {
+    "id": "kruger_intergalactic_l_21_wolf",
+    "nome": "L-21 Wolf",
+    "fabricante": "Kruger Intergalactic",
+    "thumb": "assets/ships/kruger_intergalactic_l_21_wolf.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/wolf/L-21-Wolf"
+  },
+  {
+    "id": "kruger_intergalactic_l_22_alpha_wolf",
+    "nome": "L-22 Alpha Wolf",
+    "fabricante": "Kruger Intergalactic",
+    "thumb": "assets/ships/kruger_intergalactic_l_22_alpha_wolf.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/wolf/L-22-Alpha-Wolf"
+  },
+  {
+    "id": "esperia_stinger",
+    "nome": "Stinger",
+    "fabricante": "Esperia",
+    "thumb": "assets/ships/esperia_stinger.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/stinger/Stinger"
+  },
+  {
+    "id": "grey_s_market_shiv",
+    "nome": "Shiv",
+    "fabricante": "Grey's Market",
+    "thumb": "assets/ships/grey_s_market_shiv.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/shiv/Shiv"
+  },
+  {
+    "id": "greycat_industrial_mdc",
+    "nome": "MDC",
+    "fabricante": "Greycat Industrial",
+    "thumb": "assets/ships/greycat_industrial_mdc.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/mdc/MDC"
+  },
+  {
+    "id": "roberts_space_industries_salvation",
+    "nome": "Salvation",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_salvation.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/salvation/Salvation"
+  },
+  {
+    "id": "drake_interplanetary_clipper",
+    "nome": "Clipper",
+    "fabricante": "Drake Interplanetary",
+    "thumb": "assets/ships/drake_interplanetary_clipper.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/clipper/Clipper"
+  },
+  {
+    "id": "roberts_space_industries_hermes",
+    "nome": "Hermes",
+    "fabricante": "Roberts Space Industries",
+    "thumb": "assets/ships/roberts_space_industries_hermes.webp",
+    "ultima_atualizacao": "2026-02-07",
+    "url": "/pledge/ships/hermes/Hermes"
+  }
+]

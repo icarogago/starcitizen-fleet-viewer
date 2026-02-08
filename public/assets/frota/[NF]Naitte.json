@@ -1,0 +1,52 @@
+{
+  "type": "starjumpFleetviewer",
+  "version": 1,
+  "backgroundColor": "0c000000",
+  "canvasZoom": "0.0372759372",
+  "canvasPanX": "0.0000000000",
+  "canvasPanY": "0.0000000000",
+  "shipScaleFactor": "4.0000000000",
+  "minZoom": "0.0010000000",
+  "maxZoom": "1.0000000000",
+  "canvasItems": [
+    {
+      "id": "041ef64e-5b1f-4de0-979e-21a02cee6f4f",
+      "itemType": "SHIP",
+      "x": "-456.0582851976",
+      "y": "-938.9435283479",
+      "topRotation": "0.0000000000",
+      "zoom": "1.0000000000",
+      "viewAngle": "iso",
+      "imageRes": "l",
+      "imageScale": "3.8089980679",
+      "dropShadow": "true",
+      "shipSlug": "constellation-taurus",
+      "variantSlug": "",
+      "width": "13800.0000000000",
+      "height": "8634.9986199282",
+      "autoPositionDistance": "800.0000000000",
+      "autoPositionAlignment": "Alignment.bottomCenter",
+      "defaultText": "Constellation Taurus",
+      "parentOfGroup": "c5c49541-3aad-4cc2-b738-24ac3827b8de"
+    },
+    {
+      "id": "c5c49541-3aad-4cc2-b738-24ac3827b8de",
+      "itemType": "TEXTGROUP",
+      "x": "-456.0582851976",
+      "y": "4778.5557816162",
+      "text": "Constellation Taurus",
+      "width": "8191.1865234375",
+      "height": "1200.0000000000",
+      "align": "left",
+      "fontRes": "m",
+      "fontFamily": "Font1",
+      "statfontRes": "s",
+      "statfontFamily": "Font1",
+      "childOfShip": "041ef64e-5b1f-4de0-979e-21a02cee6f4f",
+      "color": "b3ffffff",
+      "stats": [
+        "LENGTH"
+      ]
+    }
+  ]
+}
